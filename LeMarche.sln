@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Le Marche", "Le Marche\Le Marche.csproj", "{2671982F-8E83-471E-8925-997523227FCB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeMarche", "LeMarche\LeMarche.csproj", "{2671982F-8E83-471E-8925-997523227FCB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
